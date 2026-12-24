@@ -1,0 +1,145 @@
+{
+  "id": "numbers-basics",
+  "moduleId": "numbers",
+  "order": 1,
+  "difficulty": "beginner",
+  "prerequisites": [],
+  "title": {
+    "en": "Order of operations",
+    "ru": "Порядок действий"
+  },
+  "summary": {
+    "en": "Which operation comes first, and how signs work.",
+    "ru": "Что выполнять сначала и как работать со знаками."
+  },
+  "theory": {
+    "en": [
+      "First do what is in brackets, then powers, then multiplication and division from left to right, and last addition and subtraction from left to right.",
+      "The product of two numbers with the same sign is positive; with different signs it is negative."
+    ],
+    "ru": [
+      "Сначала выполняют действия в скобках, затем степени, потом умножение и деление слева направо, и в конце сложение и вычитание слева направо.",
+      "Произведение чисел одного знака положительно, разных знаков — отрицательно."
+    ]
+  },
+  "definitions": [
+    {
+      "term": {
+        "en": "Integer",
+        "ru": "Целое число"
+      },
+      "text": {
+        "en": "A natural number, its opposite, or zero.",
+        "ru": "Натуральное число, противоположное ему или нуль."
+      }
+    }
+  ],
+  "formulas": [
+    "(-a)\\cdot(-b)=ab",
+    "a-(-b)=a+b"
+  ],
+  "examples": [
+    {
+      "id": "e0",
+      "task": "2+3\\cdot 4",
+      "steps": [
+        {
+          "text": {
+            "en": "Multiply first.",
+            "ru": "Сначала умножаем."
+          },
+          "tex": "2+12"
+        },
+        {
+          "text": {
+            "en": "Then add.",
+            "ru": "Затем складываем."
+          },
+          "tex": "14"
+        }
+      ]
+    },
+    {
+      "id": "e1",
+      "task": "(-6)\\cdot(-2)-5",
+      "steps": [
+        {
+          "text": {
+            "en": "Equal signs give a positive product.",
+            "ru": "Одинаковые знаки дают плюс."
+          },
+          "tex": "12-5"
+        },
+        {
+          "text": {
+            "en": "Subtract.",
+            "ru": "Вычитаем."
+          },
+          "tex": "7"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "numbers-basics-1",
+      "version": 1,
+      "difficulty": "beginner",
+      "skills": [
+        "numbers"
+      ],
+      "task": "7-3\\cdot 5",
+      "answer": "-8",
+      "explanation": {
+        "en": "$7-15=-8$",
+        "ru": "$7-15=-8$"
+      },
+      "mistakes": []
+    },
+    {
+      "id": "numbers-basics-2",
+      "version": 1,
+      "difficulty": "beginner",
+      "skills": [
+        "numbers"
+      ],
+      "task": "(8-14):2",
+      "answer": "-3",
+      "explanation": {
+        "en": "$-6:2=-3$",
+        "ru": "$-6:2=-3$"
+      },
+      "mistakes": []
+    },
+    {
+      "id": "numbers-basics-3",
+      "version": 1,
+      "difficulty": "beginner",
+      "skills": [
+        "numbers"
+      ],
+      "task": "-4\\cdot(-3)+(-10)",
+      "answer": "2",
+      "explanation": {
+        "en": "$12-10=2$",
+        "ru": "$12-10=2$"
+      },
+      "mistakes": []
+    },
+    {
+      "id": "numbers-basics-4",
+      "version": 1,
+      "difficulty": "beginner",
+      "skills": [
+        "numbers"
+      ],
+      "task": "36:(4+2)\\cdot 3",
+      "answer": "18",
+      "explanation": {
+        "en": "$36:6\\cdot 3=18$",
+        "ru": "$36:6\\cdot 3=18$"
+      },
+      "mistakes": []
+    }
+  ]
+}

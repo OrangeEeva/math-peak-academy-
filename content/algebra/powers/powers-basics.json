@@ -1,0 +1,145 @@
+{
+  "id": "powers-basics",
+  "moduleId": "powers",
+  "order": 1,
+  "difficulty": "beginner",
+  "prerequisites": [],
+  "title": {
+    "en": "Powers and square roots",
+    "ru": "Степени и квадратные корни"
+  },
+  "summary": {
+    "en": "The main rules for powers and roots.",
+    "ru": "Основные свойства степеней и корней."
+  },
+  "theory": {
+    "en": [
+      "A natural power is repeated multiplication. When multiplying powers of the same base, add the exponents; when dividing, subtract them.",
+      "The square root $\\sqrt{a}$ of $a\\ge 0$ is the non-negative number whose square is $a$."
+    ],
+    "ru": [
+      "Степень с натуральным показателем — это повторное умножение. При умножении степеней с одним основанием показатели складывают, при делении вычитают.",
+      "Квадратный корень $\\sqrt{a}$ из $a\\ge 0$ — это неотрицательное число, квадрат которого равен $a$."
+    ]
+  },
+  "definitions": [
+    {
+      "term": {
+        "en": "Negative exponent",
+        "ru": "Отрицательный показатель"
+      },
+      "text": {
+        "en": "$a^{-n}=\\dfrac{1}{a^n}$ for $a\\neq 0$.",
+        "ru": "$a^{-n}=\\dfrac{1}{a^n}$ при $a\\neq 0$."
+      }
+    }
+  ],
+  "formulas": [
+    "a^m\\cdot a^n=a^{m+n}",
+    "\\sqrt{a}\\cdot\\sqrt{b}=\\sqrt{ab},\\; a,b\\ge 0"
+  ],
+  "examples": [
+    {
+      "id": "e0",
+      "task": "2^3\\cdot 2^4",
+      "steps": [
+        {
+          "text": {
+            "en": "Add the exponents.",
+            "ru": "Складываем показатели."
+          },
+          "tex": "2^7"
+        },
+        {
+          "text": {
+            "en": "Calculate.",
+            "ru": "Вычислим."
+          },
+          "tex": "128"
+        }
+      ]
+    },
+    {
+      "id": "e1",
+      "task": "\\sqrt{144}+3^2",
+      "steps": [
+        {
+          "text": {
+            "en": "Find the root and the power.",
+            "ru": "Найдём корень и степень."
+          },
+          "tex": "12+9"
+        },
+        {
+          "text": {
+            "en": "Add.",
+            "ru": "Складываем."
+          },
+          "tex": "21"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "powers-basics-1",
+      "version": 1,
+      "difficulty": "beginner",
+      "skills": [
+        "powers"
+      ],
+      "task": "5^2-2^4",
+      "answer": "9",
+      "explanation": {
+        "en": "$25-16=9$",
+        "ru": "$25-16=9$"
+      },
+      "mistakes": []
+    },
+    {
+      "id": "powers-basics-2",
+      "version": 1,
+      "difficulty": "beginner",
+      "skills": [
+        "powers"
+      ],
+      "task": "3^7:3^5",
+      "answer": "9",
+      "explanation": {
+        "en": "$3^2=9$",
+        "ru": "$3^2=9$"
+      },
+      "mistakes": []
+    },
+    {
+      "id": "powers-basics-3",
+      "version": 1,
+      "difficulty": "beginner",
+      "skills": [
+        "powers"
+      ],
+      "task": "2^{-3}",
+      "answer": "1/8",
+      "explanation": {
+        "en": "$\\dfrac{1}{2^3}=\\dfrac18$",
+        "ru": "$\\dfrac{1}{2^3}=\\dfrac18$"
+      },
+      "mistakes": []
+    },
+    {
+      "id": "powers-basics-4",
+      "version": 1,
+      "difficulty": "beginner",
+      "skills": [
+        "powers"
+      ],
+      "task": "\\sqrt{50}\\cdot\\sqrt{2}",
+      "answer": "10",
+      "explanation": {
+        "en": "$\\sqrt{100}=10$",
+        "ru": "$\\sqrt{100}=10$"
+      },
+      "mistakes": []
+    }
+  ]
+}

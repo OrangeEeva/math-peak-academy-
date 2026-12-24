@@ -29,8 +29,8 @@ export function ExerciseCard({ exercise }: { exercise: Exercise }) {
         <input aria-label={t('exercise.answer')} placeholder={t('exercise.answer')} autoComplete="off" value={input}
           onChange={(e) => { setInput(e.target.value); setResult(null); }} />
         <button type="submit" disabled={!input.trim()}>{t('exercise.check')}</button>
-        <button type="button" onClick={() => submit('none')}>{t('exercise.none')}</button>
-        <button type="button" onClick={() => submit('all')}>{t('exercise.all')}</button>
+        {exercise.task.includes('=') && <button type="button" onClick={() => submit('none')}>{t('exercise.none')}</button>}
+        {exercise.task.includes('=') && <button type="button" onClick={() => submit('all')}>{t('exercise.all')}</button>}
       </form>
       {parsed && <p className="note">{t('exercise.readAs')}: <Formula tex={parsed.tex} /></p>}
       {result && (

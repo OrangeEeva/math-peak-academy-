@@ -18,6 +18,7 @@ export function DisciplinePage() {
           <li key={m.id}>
             <h2>{m.title[locale]}</h2>
             <p>{m.summary[locale]}</p>
+            {listLessons(m.id).length === 0 && <p><em>{t('module.soon')}</em></p>}
             {listLessons(m.id).map((l) => (
               <Link className="lesson" key={l.id} to={`/disciplines/${discipline.id}/lessons/${l.id}`}>{l.title[locale]}</Link>
             ))}

@@ -1,0 +1,147 @@
+{
+  "id": "fractions-basics",
+  "moduleId": "fractions",
+  "order": 1,
+  "difficulty": "beginner",
+  "prerequisites": [],
+  "title": {
+    "en": "Fractions and percentages",
+    "ru": "Дроби и проценты"
+  },
+  "summary": {
+    "en": "Add, multiply and divide fractions; find a percentage.",
+    "ru": "Складываем, умножаем и делим дроби, находим проценты."
+  },
+  "theory": {
+    "en": [
+      "To add fractions, bring them to a common denominator. To multiply, multiply numerators and denominators. To divide, multiply by the reciprocal.",
+      "One percent is one hundredth of a number."
+    ],
+    "ru": [
+      "Чтобы сложить дроби, их приводят к общему знаменателю. При умножении перемножают числители и знаменатели. Деление заменяют умножением на обратную дробь.",
+      "Один процент — это одна сотая числа."
+    ]
+  },
+  "definitions": [
+    {
+      "term": {
+        "en": "Reciprocal",
+        "ru": "Обратная дробь"
+      },
+      "text": {
+        "en": "For $\\dfrac{a}{b}$ it is $\\dfrac{b}{a}$, where $a,b\\neq 0$.",
+        "ru": "Для $\\dfrac{a}{b}$ это $\\dfrac{b}{a}$, где $a,b\\neq 0$."
+      }
+    }
+  ],
+  "formulas": [
+    "\\dfrac{a}{b}:\\dfrac{c}{d}=\\dfrac{a}{b}\\cdot\\dfrac{d}{c}",
+    "p\\%\\text{ }a=\\dfrac{p\\cdot a}{100}"
+  ],
+  "examples": [
+    {
+      "id": "e0",
+      "task": "\\dfrac12+\\dfrac13",
+      "steps": [
+        {
+          "text": {
+            "en": "Use the denominator 6.",
+            "ru": "Общий знаменатель 6."
+          },
+          "tex": "\\dfrac36+\\dfrac26"
+        },
+        {
+          "text": {
+            "en": "Add the numerators.",
+            "ru": "Складываем числители."
+          },
+          "tex": "\\dfrac56"
+        }
+      ]
+    },
+    {
+      "id": "e1",
+      "task": "25\\%\\cdot 80",
+      "steps": [
+        {
+          "text": {
+            "en": "Write the percentage as a fraction.",
+            "ru": "Запишем проценты дробью."
+          },
+          "tex": "\\dfrac{25}{100}\\cdot 80"
+        },
+        {
+          "text": {
+            "en": "Calculate.",
+            "ru": "Вычислим."
+          },
+          "tex": "20"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "fractions-basics-1",
+      "version": 1,
+      "difficulty": "beginner",
+      "skills": [
+        "fractions"
+      ],
+      "task": "\\dfrac14+\\dfrac16",
+      "answer": "5/12",
+      "explanation": {
+        "en": "$\\dfrac{3}{12}+\\dfrac{2}{12}=\\dfrac{5}{12}$",
+        "ru": "$\\dfrac{3}{12}+\\dfrac{2}{12}=\\dfrac{5}{12}$"
+      },
+      "mistakes": []
+    },
+    {
+      "id": "fractions-basics-2",
+      "version": 1,
+      "difficulty": "beginner",
+      "skills": [
+        "fractions"
+      ],
+      "task": "\\dfrac23\\cdot\\dfrac94",
+      "answer": "3/2",
+      "explanation": {
+        "en": "$\\dfrac{18}{12}=\\dfrac32$",
+        "ru": "$\\dfrac{18}{12}=\\dfrac32$"
+      },
+      "mistakes": [],
+      "form": "reduced"
+    },
+    {
+      "id": "fractions-basics-3",
+      "version": 1,
+      "difficulty": "beginner",
+      "skills": [
+        "fractions"
+      ],
+      "task": "\\dfrac35:\\dfrac67",
+      "answer": "7/10",
+      "explanation": {
+        "en": "$\\dfrac35\\cdot\\dfrac76=\\dfrac{7}{10}$",
+        "ru": "$\\dfrac35\\cdot\\dfrac76=\\dfrac{7}{10}$"
+      },
+      "mistakes": [],
+      "form": "reduced"
+    },
+    {
+      "id": "fractions-basics-4",
+      "version": 1,
+      "difficulty": "beginner",
+      "skills": [
+        "fractions"
+      ],
+      "task": "15\\%\\cdot 60",
+      "answer": "9",
+      "explanation": {
+        "en": "$0.15\\cdot 60=9$",
+        "ru": "$0{,}15\\cdot 60=9$"
+      },
+      "mistakes": []
+    }
+  ]
+}
