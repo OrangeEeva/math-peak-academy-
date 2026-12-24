@@ -9,3 +9,18 @@ const disciplines: Discipline[] = catalog;
 
 export const listDisciplines = () => disciplines;
 export const findPublished = (id: string) => disciplines.find((d) => d.id === id && d.modules.length > 0);
+
+export interface Example { id: string; task: string; steps: { text: Text; tex: string }[] }
+export interface Lesson {
+  id: string; moduleId: string; order: number;
+  difficulty: 'beginner' | 'basic' | 'intermediate' | 'advanced' | 'expert' | 'olympiad';
+  title: Text; summary: Text; theory: Record<Locale, string[]>;
+  definitions: { term: Text; text: Text }[]; formulas: string[]; examples: Example[];
+}
+
+const lessons = Object.values(
+  import.meta.glob<Lesson>('../../../../content/algebra/*/*.json', { eager: true, import: 'default' }),
+).sort((a, b) => a.order - b.order);
+
+export const listLessons = (moduleId: string) => lessons.filter((l) => l.moduleId === moduleId);
+export const findLesson = (id: string) => lessons.find((l) => l.id === id);

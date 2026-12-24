@@ -18,6 +18,8 @@ describe('routes', () => {
   it('handles unknown addresses', () => expect(open('/nope')).toContain('href="/"'));
   it('lists the Algebra modules', () => expect(open('/disciplines/algebra')).toContain('Quadratic equations'));
   it('does not open a planned discipline', () => expect(open('/disciplines/geometry')).not.toContain('<ol'));
+  it('opens a lesson with rendered formulas', () =>
+    expect(open('/disciplines/algebra/lessons/linear-basics')).toContain('class="katex'));
   it('has the same keys in both languages', () =>
     expect(Object.keys(ru).sort()).toEqual(Object.keys(en).sort()));
 });

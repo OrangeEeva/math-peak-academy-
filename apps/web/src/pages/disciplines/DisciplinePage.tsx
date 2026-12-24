@@ -1,6 +1,6 @@
 import { Link, useParams } from 'react-router-dom';
 import { useI18n } from '../../app/i18n';
-import { findPublished } from '../../services/content';
+import { findPublished, listLessons } from '../../services/content';
 import { NotFoundPage } from '../NotFoundPage';
 
 export function DisciplinePage() {
@@ -18,6 +18,9 @@ export function DisciplinePage() {
           <li key={m.id}>
             <h2>{m.title[locale]}</h2>
             <p>{m.summary[locale]}</p>
+            {listLessons(m.id).map((l) => (
+              <Link className="lesson" key={l.id} to={`/disciplines/${discipline.id}/lessons/${l.id}`}>{l.title[locale]}</Link>
+            ))}
           </li>
         ))}
       </ol>

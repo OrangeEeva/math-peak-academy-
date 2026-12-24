@@ -4,6 +4,7 @@ import { ErrorBoundary } from './ErrorBoundary';
 import { HomePage } from '../pages/home/HomePage';
 import { DisciplinesPage } from '../pages/disciplines/DisciplinesPage';
 import { DisciplinePage } from '../pages/disciplines/DisciplinePage';
+import { LessonPage } from '../pages/lesson/LessonPage';
 import { NotFoundPage } from '../pages/NotFoundPage';
 
 export const routes: RouteObject[] = [
@@ -15,6 +16,7 @@ export const routes: RouteObject[] = [
       { index: true, element: <HomePage /> },
       { path: 'disciplines', element: <DisciplinesPage /> },
       { path: 'disciplines/:disciplineId', element: <DisciplinePage /> },
+      { path: 'disciplines/:disciplineId/lessons/:lessonId', element: <LessonPage /> },
       { path: '*', element: <NotFoundPage /> },
     ],
   },

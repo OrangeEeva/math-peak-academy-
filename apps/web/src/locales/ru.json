@@ -15,6 +15,19 @@
   "catalog.title": "Разделы математики",
   "catalog.planned": "В планах",
   "catalog.modules": "Модулей",
-  "discipline.note": "Уроки пока не опубликованы.",
-  "discipline.back": "Все разделы"
+  "discipline.note": "Уроки добавляются по мере готовности модулей.",
+  "discipline.back": "Все разделы",
+  "lesson.nextStep": "Показать следующий шаг",
+  "lesson.back": "К списку модулей",
+  "lesson.level": "Уровень",
+  "lesson.theory": "Теория",
+  "lesson.definitions": "Определения",
+  "lesson.formulas": "Формулы",
+  "lesson.examples": "Разбор примеров",
+  "level.beginner": "Начальный",
+  "level.basic": "Базовый",
+  "level.intermediate": "Средний",
+  "level.advanced": "Продвинутый",
+  "level.expert": "Экспертный",
+  "level.olympiad": "Олимпиадный"
 }
