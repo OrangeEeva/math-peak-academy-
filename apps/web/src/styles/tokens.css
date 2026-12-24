@@ -1,0 +1,9 @@
+:root {
+  color-scheme: light dark;
+  --paper: #f8fafd; --ink: #14213d; --muted: #52607a; --accent: #2b59c3; --grid: #dce4f1;
+  --serif: 'Literata', Georgia, serif; --sans: system-ui, sans-serif;
+  --space: 1rem;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --paper: #111a2e; --ink: #e8eefb; --muted: #a9b6d0; --accent: #8fb0ff; --grid: #263451; }
+}
