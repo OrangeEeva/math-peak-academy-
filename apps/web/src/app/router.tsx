@@ -5,6 +5,7 @@ import { HomePage } from '../pages/home/HomePage';
 import { DisciplinesPage } from '../pages/disciplines/DisciplinesPage';
 import { DisciplinePage } from '../pages/disciplines/DisciplinePage';
 import { LessonPage } from '../pages/lesson/LessonPage';
+import { AssessmentPage } from '../features/assessment/AssessmentPage';
 import { NotFoundPage } from '../pages/NotFoundPage';
 
 export const routes: RouteObject[] = [
@@ -17,6 +18,7 @@ export const routes: RouteObject[] = [
       { path: 'disciplines', element: <DisciplinesPage /> },
       { path: 'disciplines/:disciplineId', element: <DisciplinePage /> },
       { path: 'disciplines/:disciplineId/lessons/:lessonId', element: <LessonPage /> },
+      { path: 'disciplines/:disciplineId/lessons/:lessonId/assessment', element: <AssessmentPage /> },
       { path: '*', element: <NotFoundPage /> },
     ],
   },

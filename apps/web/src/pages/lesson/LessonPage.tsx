@@ -35,6 +35,7 @@ export function LessonPage() {
       <h2>{t('exercise.title')}</h2>
       <p>{t('exercise.instruction')}</p>
       {lesson.exercises.map((e) => <ExerciseCard key={e.id} exercise={e} />)}
+      {lesson.assessment && <p><Link className="lesson" to={`/disciplines/${disciplineId}/lessons/${lesson.id}/assessment`}>{t('test.open')}</Link></p>}
     </article>
   );
 }

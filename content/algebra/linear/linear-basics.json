@@ -264,5 +264,134 @@
       },
       "mistakes": []
     }
-  ]
+  ],
+  "assessment": {
+    "blueprint": {
+      "beginner": 2,
+      "basic": 2,
+      "intermediate": 1
+    },
+    "questions": [
+      {
+        "id": "linear-basics-q1",
+        "difficulty": "beginner",
+        "skill": "one-step",
+        "task": "x + 7 = 12",
+        "answer": "5",
+        "solution": "x = 12 - 7"
+      },
+      {
+        "id": "linear-basics-q2",
+        "difficulty": "beginner",
+        "skill": "one-step",
+        "task": "x - 4 = -9",
+        "answer": "-5",
+        "solution": "x = -9 + 4"
+      },
+      {
+        "id": "linear-basics-q3",
+        "difficulty": "beginner",
+        "skill": "one-step",
+        "task": "6x = -42",
+        "answer": "-7",
+        "solution": "x = -42 : 6"
+      },
+      {
+        "id": "linear-basics-q4",
+        "difficulty": "beginner",
+        "skill": "two-step",
+        "task": "2x + 3 = 11",
+        "answer": "4",
+        "solution": "2x = 8"
+      },
+      {
+        "id": "linear-basics-q5",
+        "difficulty": "beginner",
+        "skill": "two-step",
+        "task": "5x - 8 = 22",
+        "answer": "6",
+        "solution": "5x = 30"
+      },
+      {
+        "id": "linear-basics-q6",
+        "difficulty": "beginner",
+        "skill": "two-step",
+        "task": "4x + 9 = 1",
+        "answer": "-2",
+        "solution": "4x = -8"
+      },
+      {
+        "id": "linear-basics-q7",
+        "difficulty": "basic",
+        "skill": "both-sides",
+        "task": "6x + 5 = 2x + 29",
+        "answer": "6",
+        "solution": "4x = 24"
+      },
+      {
+        "id": "linear-basics-q8",
+        "difficulty": "basic",
+        "skill": "both-sides",
+        "task": "9x - 4 = 5x + 12",
+        "answer": "4",
+        "solution": "4x = 16"
+      },
+      {
+        "id": "linear-basics-q9",
+        "difficulty": "basic",
+        "skill": "brackets",
+        "task": "3(x + 2) = 21",
+        "answer": "5",
+        "solution": "x + 2 = 7"
+      },
+      {
+        "id": "linear-basics-q10",
+        "difficulty": "basic",
+        "skill": "brackets",
+        "task": "2(3x - 1) = 4x + 7",
+        "answer": "9/2",
+        "solution": "2x = 9"
+      },
+      {
+        "id": "linear-basics-q11",
+        "difficulty": "basic",
+        "skill": "both-sides",
+        "task": "10x + 3 = 4x + 7",
+        "answer": "2/3",
+        "solution": "6x = 4"
+      },
+      {
+        "id": "linear-basics-q12",
+        "difficulty": "basic",
+        "skill": "two-step",
+        "task": "7 - 2x = 15",
+        "answer": "-4",
+        "solution": "-2x = 8"
+      },
+      {
+        "id": "linear-basics-q13",
+        "difficulty": "intermediate",
+        "skill": "special-cases",
+        "task": "5(x - 1) - 2x = 3x + 4",
+        "answer": "none",
+        "solution": "-5 = 4"
+      },
+      {
+        "id": "linear-basics-q14",
+        "difficulty": "intermediate",
+        "skill": "special-cases",
+        "task": "3(2x + 4) = 6x + 12",
+        "answer": "all",
+        "solution": "12 = 12"
+      },
+      {
+        "id": "linear-basics-q15",
+        "difficulty": "intermediate",
+        "skill": "brackets",
+        "task": "4(x - 3) = 2(x + 1) + x",
+        "answer": "14",
+        "solution": "4x - 12 = 3x + 2"
+      }
+    ]
+  }
 }

@@ -47,6 +47,11 @@ for (const { path, data } of lessons) {
     formula(e.task, path);
     if (!/^(none|all|-?\d+(\/\d+)?)$/.test(e.answer)) errors.push(`${path}: bad answer in ${e.id}`);
   }
+  const bank = data.assessment?.questions ?? [];
+  if (new Set(bank.map((q) => q.task)).size !== bank.length) errors.push(`${path}: duplicate question`);
+  for (const [level, count] of Object.entries(data.assessment?.blueprint ?? {}))
+    if (bank.filter((q) => q.difficulty === level).length < 3 * count) errors.push(`${path}: too few ${level} questions`);
+  for (const q of bank) { formula(q.task, path); formula(q.solution, path); }
   walk(data, path);
 }
 if (errors.length) throw new Error(`Content check failed:\n${errors.join('\n')}`);

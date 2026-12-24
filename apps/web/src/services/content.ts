@@ -15,11 +15,13 @@ export interface Exercise {
   id: string; version: number; difficulty: string; skills: string[]; task: string; answer: string; form?: string;
   explanation: Text; mistakes: { answer: string; feedback: Text }[];
 }
+export interface Question { id: string; difficulty: string; skill: string; task: string; answer: string; solution: string }
 export interface Lesson {
   id: string; moduleId: string; order: number;
   difficulty: 'beginner' | 'basic' | 'intermediate' | 'advanced' | 'expert' | 'olympiad';
   title: Text; summary: Text; theory: Record<Locale, string[]>;
   definitions: { term: Text; text: Text }[]; formulas: string[]; examples: Example[]; exercises: Exercise[];
+  assessment?: { blueprint: Record<string, number>; questions: Question[] };
 }
 
 const lessons = Object.values(

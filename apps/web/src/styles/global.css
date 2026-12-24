@@ -21,8 +21,9 @@ nav a.active { font-weight: 700; }
 .modules li { border-bottom: 1px solid var(--grid); padding: var(--space) 0; }
 .modules h2 { font: 700 1.15rem/1.4 var(--serif); margin: 0; }
 .modules p { margin: 0; color: var(--muted); }
-.katex-display { overflow-x: auto; overflow-y: hidden; }
+.katex-display { overflow-x: auto; overflow-y: hidden; padding: 0.4em 0; }
 .lesson { display: flex; align-items: center; min-height: 44px; }
 .example { border: 1px solid var(--grid); padding: var(--space); margin-bottom: var(--space); }
 .answer { display: flex; flex-wrap: wrap; gap: 8px; }
 .answer input { flex: 1 1 100%; min-height: 44px; font: inherit; }
+button[aria-pressed='true'] { background: var(--accent); color: var(--paper); }

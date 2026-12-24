@@ -18,3 +18,28 @@ export function saveAttempt(attempt: Attempt): boolean {
     return false;
   }
 }
+
+export interface Result { lessonId: string; at: string; score: number; total: number; skills: Record<string, { right: number; total: number }> }
+export interface Session { ids: string[]; answers: Record<string, string> }
+const RESULTS = 'math-academy.results';
+const session = (lessonId: string) => `math-academy.session.${lessonId}`;
+
+function read<T>(key: string, fallback: T): T {
+  try { return JSON.parse(localStorage.getItem(key) ?? 'null') ?? fallback; } catch { return fallback; }
+}
+function write(key: string, value: unknown): boolean {
+  try { localStorage.setItem(key, JSON.stringify(value)); return true; } catch { return false; }
+}
+
+export const listResults = (lessonId: string) => read<Result[]>(RESULTS, []).filter((r) => r.lessonId === lessonId);
+export const loadSession = (lessonId: string) => read<Session | null>(session(lessonId), null);
+export const saveSession = (lessonId: string, value: Session) => write(session(lessonId), value);
+export const clearSession = (lessonId: string) => { try { localStorage.removeItem(session(lessonId)); } catch { /* nothing to remove */ } };
+
+/** A damaged history is left untouched rather than replaced. */
+export function saveResult(result: Result): boolean {
+  try {
+    const all: unknown = JSON.parse(localStorage.getItem(RESULTS) ?? '[]');
+    return Array.isArray(all) && write(RESULTS, [...all, result]);
+  } catch { return false; }
+}
