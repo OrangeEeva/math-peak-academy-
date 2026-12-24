@@ -16,6 +16,8 @@ const open = (path: string) =>
 describe('routes', () => {
   it('opens the home page', () => expect(open('/')).toContain('3x + 5 = 20'));
   it('handles unknown addresses', () => expect(open('/nope')).toContain('href="/"'));
+  it('lists the Algebra modules', () => expect(open('/disciplines/algebra')).toContain('Quadratic equations'));
+  it('does not open a planned discipline', () => expect(open('/disciplines/geometry')).not.toContain('<ol'));
   it('has the same keys in both languages', () =>
     expect(Object.keys(ru).sort()).toEqual(Object.keys(en).sort()));
 });

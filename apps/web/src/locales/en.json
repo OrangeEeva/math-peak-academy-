@@ -1,1 +1,20 @@
-{"nav.home":"Home","language":"Language","home.title":"Learn mathematics step by step","home.lead":"Algebra comes first: theory, worked examples, practice and assessments.","home.example":"A worked example","home.subtract":"Subtract 5 from both sides","home.divide":"Divide both sides by 3","notFound.title":"Page not found","notFound.back":"Go to the home page","error.title":"This page could not be shown","error.reload":"Reload the page"}
+{
+  "nav.home": "Home",
+  "language": "Language",
+  "home.title": "Learn mathematics step by step",
+  "home.lead": "Algebra comes first: theory, worked examples, practice and assessments.",
+  "home.example": "A worked example",
+  "home.subtract": "Subtract 5 from both sides",
+  "home.divide": "Divide both sides by 3",
+  "notFound.title": "Page not found",
+  "notFound.back": "Go to the home page",
+  "error.title": "This page could not be shown",
+  "error.reload": "Reload the page",
+  "nav.disciplines": "Disciplines",
+  "home.browse": "Browse disciplines",
+  "catalog.title": "Disciplines",
+  "catalog.planned": "Planned",
+  "catalog.modules": "Modules",
+  "discipline.note": "Lessons are not published yet.",
+  "discipline.back": "All disciplines"
+}

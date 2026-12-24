@@ -1,0 +1,177 @@
+[
+  {
+    "id": "algebra",
+    "title": {
+      "en": "Algebra",
+      "ru": "Алгебра"
+    },
+    "modules": [
+      {
+        "id": "numbers",
+        "title": {
+          "en": "Numbers and arithmetic operations",
+          "ru": "Числа и арифметические действия"
+        },
+        "summary": {
+          "en": "Order of operations, signs and properties",
+          "ru": "Порядок действий, знаки и свойства"
+        }
+      },
+      {
+        "id": "fractions",
+        "title": {
+          "en": "Fractions and percentages",
+          "ru": "Дроби и проценты"
+        },
+        "summary": {
+          "en": "Operations with fractions, ratios, percentages",
+          "ru": "Действия с дробями, отношения, проценты"
+        }
+      },
+      {
+        "id": "powers",
+        "title": {
+          "en": "Exponents and roots",
+          "ru": "Степени и корни"
+        },
+        "summary": {
+          "en": "Power rules and simplifying radicals",
+          "ru": "Свойства степеней и упрощение корней"
+        }
+      },
+      {
+        "id": "expressions",
+        "title": {
+          "en": "Algebraic expressions",
+          "ru": "Алгебраические выражения"
+        },
+        "summary": {
+          "en": "Variables, substitution, like terms",
+          "ru": "Переменные, подстановка, подобные слагаемые"
+        }
+      },
+      {
+        "id": "brackets",
+        "title": {
+          "en": "Expanding brackets",
+          "ru": "Раскрытие скобок"
+        },
+        "summary": {
+          "en": "The distributive law and binomial products",
+          "ru": "Распределительный закон и произведение двучленов"
+        }
+      },
+      {
+        "id": "linear",
+        "title": {
+          "en": "Linear equations",
+          "ru": "Линейные уравнения"
+        },
+        "summary": {
+          "en": "Solving equations and word problems",
+          "ru": "Решение уравнений и текстовых задач"
+        }
+      },
+      {
+        "id": "inequalities",
+        "title": {
+          "en": "Inequalities",
+          "ru": "Неравенства"
+        },
+        "summary": {
+          "en": "Intervals and linear inequalities",
+          "ru": "Промежутки и линейные неравенства"
+        }
+      },
+      {
+        "id": "systems",
+        "title": {
+          "en": "Systems of equations",
+          "ru": "Системы уравнений"
+        },
+        "summary": {
+          "en": "Substitution and elimination",
+          "ru": "Подстановка и сложение"
+        }
+      },
+      {
+        "id": "polynomials",
+        "title": {
+          "en": "Polynomials and special products",
+          "ru": "Многочлены и формулы сокращённого умножения"
+        },
+        "summary": {
+          "en": "Factoring and standard identities",
+          "ru": "Разложение на множители и тождества"
+        }
+      },
+      {
+        "id": "quadratics",
+        "title": {
+          "en": "Quadratic equations",
+          "ru": "Квадратные уравнения"
+        },
+        "summary": {
+          "en": "Discriminant, roots and Vieta's formulas",
+          "ru": "Дискриминант, корни и теорема Виета"
+        }
+      }
+    ]
+  },
+  {
+    "id": "arithmetic",
+    "title": {
+      "en": "Arithmetic and number theory",
+      "ru": "Арифметика и теория чисел"
+    },
+    "modules": []
+  },
+  {
+    "id": "geometry",
+    "title": {
+      "en": "Geometry",
+      "ru": "Геометрия"
+    },
+    "modules": []
+  },
+  {
+    "id": "trigonometry",
+    "title": {
+      "en": "Trigonometry",
+      "ru": "Тригонометрия"
+    },
+    "modules": []
+  },
+  {
+    "id": "probability",
+    "title": {
+      "en": "Probability and statistics",
+      "ru": "Вероятность и статистика"
+    },
+    "modules": []
+  },
+  {
+    "id": "logic",
+    "title": {
+      "en": "Mathematical logic",
+      "ru": "Математическая логика"
+    },
+    "modules": []
+  },
+  {
+    "id": "analysis",
+    "title": {
+      "en": "Mathematical analysis",
+      "ru": "Математический анализ"
+    },
+    "modules": []
+  },
+  {
+    "id": "olympiad",
+    "title": {
+      "en": "Olympiad mathematics",
+      "ru": "Олимпиадная математика"
+    },
+    "modules": []
+  }
+]
