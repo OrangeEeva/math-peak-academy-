@@ -3,6 +3,7 @@ import { useI18n } from '../../app/i18n';
 import { Formula, MathText } from '../../components/MathText';
 import { findLesson } from '../../services/content';
 import { NotFoundPage } from '../NotFoundPage';
+import { ExerciseCard } from '../../features/exercise/ExerciseCard';
 import { WorkedExample } from './WorkedExample';
 
 export function LessonPage() {
@@ -31,6 +32,9 @@ export function LessonPage() {
       {lesson.formulas.map((tex) => <Formula key={tex} tex={tex} block />)}
       <h2>{t('lesson.examples')}</h2>
       {lesson.examples.map((e) => <WorkedExample key={e.id} example={e} />)}
+      <h2>{t('exercise.title')}</h2>
+      <p>{t('exercise.instruction')}</p>
+      {lesson.exercises.map((e) => <ExerciseCard key={e.id} exercise={e} />)}
     </article>
   );
 }

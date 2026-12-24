@@ -29,5 +29,17 @@
   "level.intermediate": "Intermediate",
   "level.advanced": "Advanced",
   "level.expert": "Expert",
-  "level.olympiad": "Olympiad"
+  "level.olympiad": "Olympiad",
+  "exercise.title": "Exercises",
+  "exercise.instruction": "Solve each equation. Type a number or a fraction such as -3/4.",
+  "exercise.answer": "Your answer",
+  "exercise.readAs": "Read as",
+  "exercise.check": "Check",
+  "exercise.none": "No solutions",
+  "exercise.all": "Any number",
+  "exercise.correct": "Correct",
+  "exercise.partial": "Right value. Now reduce the fraction.",
+  "exercise.incorrect": "Not correct yet",
+  "exercise.unreadable": "This could not be read. Use a number or a fraction.",
+  "exercise.notSaved": "This attempt could not be saved on this device."
 }

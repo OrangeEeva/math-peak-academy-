@@ -29,5 +29,17 @@
   "level.intermediate": "Средний",
   "level.advanced": "Продвинутый",
   "level.expert": "Экспертный",
-  "level.olympiad": "Олимпиадный"
+  "level.olympiad": "Олимпиадный",
+  "exercise.title": "Упражнения",
+  "exercise.instruction": "Решите уравнения. Введите число или дробь, например -3/4.",
+  "exercise.answer": "Ваш ответ",
+  "exercise.readAs": "Распознано как",
+  "exercise.check": "Проверить",
+  "exercise.none": "Корней нет",
+  "exercise.all": "Любое число",
+  "exercise.correct": "Верно",
+  "exercise.partial": "Значение верное. Теперь сократите дробь.",
+  "exercise.incorrect": "Пока неверно",
+  "exercise.unreadable": "Не удалось распознать. Введите число или дробь.",
+  "exercise.notSaved": "Не удалось сохранить попытку на этом устройстве."
 }

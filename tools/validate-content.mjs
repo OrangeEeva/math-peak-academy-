@@ -43,6 +43,10 @@ for (const { path, data } of lessons) {
     formula(example.task, path);
     for (const step of example.steps) formula(step.tex, path);
   }
+  for (const e of data.exercises ?? []) {
+    formula(e.task, path);
+    if (!/^(none|all|-?\d+(\/\d+)?)$/.test(e.answer)) errors.push(`${path}: bad answer in ${e.id}`);
+  }
   walk(data, path);
 }
 if (errors.length) throw new Error(`Content check failed:\n${errors.join('\n')}`);

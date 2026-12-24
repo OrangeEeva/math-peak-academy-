@@ -11,11 +11,15 @@ export const listDisciplines = () => disciplines;
 export const findPublished = (id: string) => disciplines.find((d) => d.id === id && d.modules.length > 0);
 
 export interface Example { id: string; task: string; steps: { text: Text; tex: string }[] }
+export interface Exercise {
+  id: string; version: number; difficulty: string; skills: string[]; task: string; answer: string; form?: string;
+  explanation: Text; mistakes: { answer: string; feedback: Text }[];
+}
 export interface Lesson {
   id: string; moduleId: string; order: number;
   difficulty: 'beginner' | 'basic' | 'intermediate' | 'advanced' | 'expert' | 'olympiad';
   title: Text; summary: Text; theory: Record<Locale, string[]>;
-  definitions: { term: Text; text: Text }[]; formulas: string[]; examples: Example[];
+  definitions: { term: Text; text: Text }[]; formulas: string[]; examples: Example[]; exercises: Exercise[];
 }
 
 const lessons = Object.values(

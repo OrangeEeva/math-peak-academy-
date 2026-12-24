@@ -1,25 +1,268 @@
 {
-"id":"linear-basics","moduleId":"linear","order":1,"difficulty":"beginner","prerequisites":[],
-"title":{"en":"Linear equations in one variable","ru":"Линейные уравнения с одной переменной"},
-"summary":{"en":"Solve an equation by doing the same thing to both sides.","ru":"Решаем уравнение, выполняя одно и то же действие с обеими частями."},
-"theory":{
-"en":["An equation states that two expressions are equal. To solve it means to find every value of the variable that makes the statement true.","The solutions stay the same if you add or subtract the same number or $x$-term on both sides, or multiply or divide both sides by the same non-zero number.","If the $x$-terms cancel, you get either a false statement such as $0 = 3$ (no solutions) or a true one such as $0 = 0$ (every number is a solution)."],
-"ru":["Уравнение утверждает, что два выражения равны. Решить его значит найти все значения переменной, при которых равенство верно.","Корни не изменятся, если прибавить или вычесть из обеих частей одно и то же число или слагаемое с $x$, а также умножить или разделить обе части на одно и то же число, не равное нулю.","Если слагаемые с $x$ сокращаются, получается либо неверное равенство, например $0 = 3$ (корней нет), либо верное, например $0 = 0$ (корнем является любое число)."]},
-"definitions":[
-{"term":{"en":"Root","ru":"Корень уравнения"},"text":{"en":"A value of the variable that makes the equation true.","ru":"Значение переменной, при котором уравнение обращается в верное равенство."}},
-{"term":{"en":"Linear equation","ru":"Линейное уравнение"},"text":{"en":"An equation of the form $ax = b$, where $a$ and $b$ are numbers.","ru":"Уравнение вида $ax = b$, где $a$ и $b$ — числа."}}],
-"formulas":["ax = b,\\; a \\neq 0 \\;\\Rightarrow\\; x = \\dfrac{b}{a}"],
-"examples":[
-{"id":"two-step","task":"4x - 7 = 13","steps":[
-{"text":{"en":"Add 7 to both sides.","ru":"Прибавим 7 к обеим частям."},"tex":"4x = 20"},
-{"text":{"en":"Divide both sides by 4.","ru":"Разделим обе части на 4."},"tex":"x = 5"},
-{"text":{"en":"Check by substitution.","ru":"Проверим подстановкой."},"tex":"4 \\cdot 5 - 7 = 13"}]},
-{"id":"both-sides","task":"5x + 4 = 2x + 19","steps":[
-{"text":{"en":"Subtract $2x$ from both sides.","ru":"Вычтем $2x$ из обеих частей."},"tex":"3x + 4 = 19"},
-{"text":{"en":"Subtract 4 from both sides.","ru":"Вычтем 4 из обеих частей."},"tex":"3x = 15"},
-{"text":{"en":"Divide both sides by 3.","ru":"Разделим обе части на 3."},"tex":"x = 5"}]},
-{"id":"brackets","task":"3(x - 2) = 2x + 5","steps":[
-{"text":{"en":"Expand the brackets.","ru":"Раскроем скобки."},"tex":"3x - 6 = 2x + 5"},
-{"text":{"en":"Subtract $2x$ from both sides.","ru":"Вычтем $2x$ из обеих частей."},"tex":"x - 6 = 5"},
-{"text":{"en":"Add 6 to both sides.","ru":"Прибавим 6 к обеим частям."},"tex":"x = 11"}]}]
+  "id": "linear-basics",
+  "moduleId": "linear",
+  "order": 1,
+  "difficulty": "beginner",
+  "prerequisites": [],
+  "title": {
+    "en": "Linear equations in one variable",
+    "ru": "Линейные уравнения с одной переменной"
+  },
+  "summary": {
+    "en": "Solve an equation by doing the same thing to both sides.",
+    "ru": "Решаем уравнение, выполняя одно и то же действие с обеими частями."
+  },
+  "theory": {
+    "en": [
+      "An equation states that two expressions are equal. To solve it means to find every value of the variable that makes the statement true.",
+      "The solutions stay the same if you add or subtract the same number or $x$-term on both sides, or multiply or divide both sides by the same non-zero number.",
+      "If the $x$-terms cancel, you get either a false statement such as $0 = 3$ (no solutions) or a true one such as $0 = 0$ (every number is a solution)."
+    ],
+    "ru": [
+      "Уравнение утверждает, что два выражения равны. Решить его значит найти все значения переменной, при которых равенство верно.",
+      "Корни не изменятся, если прибавить или вычесть из обеих частей одно и то же число или слагаемое с $x$, а также умножить или разделить обе части на одно и то же число, не равное нулю.",
+      "Если слагаемые с $x$ сокращаются, получается либо неверное равенство, например $0 = 3$ (корней нет), либо верное, например $0 = 0$ (корнем является любое число)."
+    ]
+  },
+  "definitions": [
+    {
+      "term": {
+        "en": "Root",
+        "ru": "Корень уравнения"
+      },
+      "text": {
+        "en": "A value of the variable that makes the equation true.",
+        "ru": "Значение переменной, при котором уравнение обращается в верное равенство."
+      }
+    },
+    {
+      "term": {
+        "en": "Linear equation",
+        "ru": "Линейное уравнение"
+      },
+      "text": {
+        "en": "An equation of the form $ax = b$, where $a$ and $b$ are numbers.",
+        "ru": "Уравнение вида $ax = b$, где $a$ и $b$ — числа."
+      }
+    }
+  ],
+  "formulas": [
+    "ax = b,\\; a \\neq 0 \\;\\Rightarrow\\; x = \\dfrac{b}{a}"
+  ],
+  "examples": [
+    {
+      "id": "two-step",
+      "task": "4x - 7 = 13",
+      "steps": [
+        {
+          "text": {
+            "en": "Add 7 to both sides.",
+            "ru": "Прибавим 7 к обеим частям."
+          },
+          "tex": "4x = 20"
+        },
+        {
+          "text": {
+            "en": "Divide both sides by 4.",
+            "ru": "Разделим обе части на 4."
+          },
+          "tex": "x = 5"
+        },
+        {
+          "text": {
+            "en": "Check by substitution.",
+            "ru": "Проверим подстановкой."
+          },
+          "tex": "4 \\cdot 5 - 7 = 13"
+        }
+      ]
+    },
+    {
+      "id": "both-sides",
+      "task": "5x + 4 = 2x + 19",
+      "steps": [
+        {
+          "text": {
+            "en": "Subtract $2x$ from both sides.",
+            "ru": "Вычтем $2x$ из обеих частей."
+          },
+          "tex": "3x + 4 = 19"
+        },
+        {
+          "text": {
+            "en": "Subtract 4 from both sides.",
+            "ru": "Вычтем 4 из обеих частей."
+          },
+          "tex": "3x = 15"
+        },
+        {
+          "text": {
+            "en": "Divide both sides by 3.",
+            "ru": "Разделим обе части на 3."
+          },
+          "tex": "x = 5"
+        }
+      ]
+    },
+    {
+      "id": "brackets",
+      "task": "3(x - 2) = 2x + 5",
+      "steps": [
+        {
+          "text": {
+            "en": "Expand the brackets.",
+            "ru": "Раскроем скобки."
+          },
+          "tex": "3x - 6 = 2x + 5"
+        },
+        {
+          "text": {
+            "en": "Subtract $2x$ from both sides.",
+            "ru": "Вычтем $2x$ из обеих частей."
+          },
+          "tex": "x - 6 = 5"
+        },
+        {
+          "text": {
+            "en": "Add 6 to both sides.",
+            "ru": "Прибавим 6 к обеим частям."
+          },
+          "tex": "x = 11"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "linear-basics-1",
+      "version": 1,
+      "difficulty": "beginner",
+      "skills": [
+        "one-step"
+      ],
+      "task": "x + 9 = 4",
+      "answer": "-5",
+      "explanation": {
+        "en": "Subtract 9 from both sides: $x = 4 - 9 = -5$.",
+        "ru": "Вычтем 9 из обеих частей: $x = 4 - 9 = -5$."
+      },
+      "mistakes": [
+        {
+          "answer": "13",
+          "feedback": {
+            "en": "Subtract 9, do not add it.",
+            "ru": "Число 9 нужно вычесть, а не прибавить."
+          }
+        }
+      ]
+    },
+    {
+      "id": "linear-basics-2",
+      "version": 1,
+      "difficulty": "beginner",
+      "skills": [
+        "two-step"
+      ],
+      "task": "3x - 5 = 16",
+      "answer": "7",
+      "explanation": {
+        "en": "$3x = 16 + 5 = 21$, so $x = 7$.",
+        "ru": "$3x = 16 + 5 = 21$, поэтому $x = 7$."
+      },
+      "mistakes": [
+        {
+          "answer": "11/3",
+          "feedback": {
+            "en": "Add 5 to both sides instead of subtracting it.",
+            "ru": "К обеим частям нужно прибавить 5, а не вычесть."
+          }
+        }
+      ]
+    },
+    {
+      "id": "linear-basics-3",
+      "version": 1,
+      "difficulty": "basic",
+      "skills": [
+        "both-sides"
+      ],
+      "task": "7x + 2 = 3x + 18",
+      "answer": "4",
+      "explanation": {
+        "en": "$4x + 2 = 18$, then $4x = 16$ and $x = 4$.",
+        "ru": "$4x + 2 = 18$, затем $4x = 16$ и $x = 4$."
+      },
+      "mistakes": [
+        {
+          "answer": "5",
+          "feedback": {
+            "en": "Check the sign when moving 2.",
+            "ru": "Проверьте знак при переносе числа 2."
+          }
+        }
+      ]
+    },
+    {
+      "id": "linear-basics-4",
+      "version": 1,
+      "difficulty": "basic",
+      "skills": [
+        "two-step"
+      ],
+      "task": "8x + 1 = 7",
+      "answer": "3/4",
+      "explanation": {
+        "en": "$8x = 6$, so $x = \\dfrac{6}{8} = \\dfrac{3}{4}$.",
+        "ru": "$8x = 6$, поэтому $x = \\dfrac{6}{8} = \\dfrac{3}{4}$."
+      },
+      "mistakes": [
+        {
+          "answer": "1",
+          "feedback": {
+            "en": "Subtract 1 from both sides.",
+            "ru": "Из обеих частей нужно вычесть 1."
+          }
+        }
+      ],
+      "form": "reduced"
+    },
+    {
+      "id": "linear-basics-5",
+      "version": 1,
+      "difficulty": "basic",
+      "skills": [
+        "brackets"
+      ],
+      "task": "2(x + 4) = 5x - 1",
+      "answer": "3",
+      "explanation": {
+        "en": "$2x + 8 = 5x - 1$, so $9 = 3x$ and $x = 3$.",
+        "ru": "$2x + 8 = 5x - 1$, поэтому $9 = 3x$ и $x = 3$."
+      },
+      "mistakes": [
+        {
+          "answer": "5/3",
+          "feedback": {
+            "en": "Multiply both terms in the brackets by 2.",
+            "ru": "На 2 нужно умножить оба слагаемых в скобках."
+          }
+        }
+      ]
+    },
+    {
+      "id": "linear-basics-6",
+      "version": 1,
+      "difficulty": "basic",
+      "skills": [
+        "special-cases"
+      ],
+      "task": "4(x + 1) = 4x + 1",
+      "answer": "none",
+      "explanation": {
+        "en": "$4x + 4 = 4x + 1$ gives $4 = 1$, which is false.",
+        "ru": "$4x + 4 = 4x + 1$ даёт $4 = 1$, это неверно."
+      },
+      "mistakes": []
+    }
+  ]
 }

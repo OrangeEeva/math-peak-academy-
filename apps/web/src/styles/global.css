@@ -24,3 +24,5 @@ nav a.active { font-weight: 700; }
 .katex-display { overflow-x: auto; overflow-y: hidden; }
 .lesson { display: flex; align-items: center; min-height: 44px; }
 .example { border: 1px solid var(--grid); padding: var(--space); margin-bottom: var(--space); }
+.answer { display: flex; flex-wrap: wrap; gap: 8px; }
+.answer input { flex: 1 1 100%; min-height: 44px; font: inherit; }
